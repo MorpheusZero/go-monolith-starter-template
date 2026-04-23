@@ -5,7 +5,7 @@ This project is meant to serve as a starter template for building modular monoli
 ### What does it include?
 
 - [Chi Router](https://go-chi.io/) A fast and lightweight HTTP router
-- [Heimdall](https://github.com/morpheuszero/go-heimdall) A super simple Postgres DB Migration tool
+- [Heimdall](https://github.com/morpheuszero/go-heimdall) A super simple MariaDB/MySQL DB Migration tool
 - [SQLx](https://jmoiron.github.io/sqlx/) A set of extensions for SQL built on top of the stdlib database package
 - [JWT Support](https://golang-jwt.github.io/jwt/) Simple and fast JWT support
 - [Zerolog](https://github.com/rs/zerolog) Zero allocation JSON logger
@@ -55,7 +55,7 @@ Finally, it has included some workflow examples for running CI in Github Actions
 This will start all services in Docker containers and make them available at:
 
 - **Application**: http://localhost:3000
-- **PostgreSQL**: localhost:5432
+- **MariaDB**: localhost:3306
 
 ## Development Commands 🛠️
 

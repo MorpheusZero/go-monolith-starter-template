@@ -2,7 +2,7 @@ package database
 
 import (
 	"github.com/jmoiron/sqlx"
-	_ "github.com/lib/pq"
+	_ "github.com/go-sql-driver/mysql"
 	"github.com/morpheuszero/starter-template/server/util"
 )
 
@@ -15,7 +15,7 @@ func NewAppDataSource() *AppDataSource {
 }
 
 func (d *AppDataSource) Connect(dbConnectionString string) {
-	db, err := sqlx.Connect("postgres", dbConnectionString)
+	db, err := sqlx.Connect("mysql", dbConnectionString)
 	if err != nil {
 		panic(err)
 	}

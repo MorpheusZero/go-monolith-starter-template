@@ -1,11 +1,10 @@
 name: parallax-game
 services:
-  postgres:
-    image: postgres:17-alpine
-    container_name: postgres
+  mariadb:
+    image: mariadb:11
+    container_name: mariadb
     environment:
-      POSTGRES_USER: postgres
-      POSTGRES_PASSWORD: password
-      POSTGRES_DB: parallax
+      MYSQL_ROOT_PASSWORD: password
+      MYSQL_DATABASE: parallax
     ports:
-      - "5432:5432"
+      - "3306:3306"
